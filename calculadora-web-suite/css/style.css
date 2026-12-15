@@ -55,7 +55,7 @@ body.dark {
     --cor-cards: #111a30;
     --cor-bordas: #26334d;
     --cor-texto-principal: #f8fafc;
-    --cor-texto-secundario: #94A3B8;
+    --cor-texto-secundario: #b2c0d6;
     --cor-destaque: #8B5CF6;
     --cor-destaque-secundario: #3B82F6;
 
@@ -113,10 +113,17 @@ button {
 
 main {
     background-color: var(--cor-fundo);
+    margin-top: 100px;
+}
+
+h3 {
+    color: var(--cor-texto-principal);
+    font-weight: 500;
 }
 
 p {
     color: var(--cor-texto-secundario);
+    line-height: 1.5rem;
 }
 
 .titulo {
@@ -138,6 +145,23 @@ p {
     stroke: var(--cor-texto-principal);
 }
 
+.desaparecer {
+    display: none;
+}
+
+.container-grande {
+    border: 1px solid var(--cor-bordas);
+    border-radius: 25px;
+    margin: 16px;
+    margin-top: 60px;
+    padding: 15px;
+    background-color: var(--cor-cards);
+}
+
+.secao-principal {
+    padding: 15px;
+}
+
 /* HEADER */
 
 header {
@@ -145,6 +169,13 @@ header {
     padding: 15px;
     margin-bottom: 25px;
     border-bottom: 1px solid var(--cor-bordas);
+    background-color: var(--cor-cards);
+
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
 }
 
 header ul {
@@ -176,8 +207,8 @@ header img:hover {
     width: 135px;
 }
 
-.desaparecer {
-    display: none;
+section[id] {
+    scroll-margin-top: 100px;
 }
 
 /* MENU LATERAL E SUAS RESPONSIVIDADES */
@@ -289,11 +320,6 @@ header img:hover {
     border-bottom: 1px solid var(--cor-bordas);
 }
 
-#introducao p {
-    line-height: 1.5rem;
-    font-size: 0.95rem;
-}
-
 /* SEÇÃO DE ESCOLHA DA CALCULADORA */
 
 #escolha-calculadora {
@@ -335,13 +361,7 @@ header img:hover {
 }
 
 .opcoes-calculadora h3 {
-    font-weight: 500;
     color: var(--cor-texto-principal);
-}
-
-.opcoes-calculadora p {
-    line-height: 1.5rem;
-    font-size: 0.95rem;
 }
 
 .titulos-opcao-calculadora {
@@ -390,10 +410,91 @@ header img:hover {
 
 /* PAINEL DE ATIVIDADES */
 
-#painel-atividades {
-    border: 1px solid var(--cor-bordas);
-    border-radius: 25px;
-    margin: 16px;
-    padding: 10px;
-    background-color: var(--cor-cards);
+#painel-atividades article {
+    margin-bottom: 50px
 }
+
+#painel-atividades h3 {
+    font-size: 1.4rem;
+}
+
+#atividades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 24px;
+}
+
+#atividades div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#atividades div svg {
+    width: 40px;
+    height: 40px;
+}
+
+#atividades div p {
+    margin-left: 5px;
+}
+
+.informacao-painel-atividades {
+    font-size: 22px;
+    color: var(--cor-texto-principal);
+}
+
+/* CALCULADORAS MAIS UTILIZADAS */
+
+.tipos-calculadora {
+    margin-top: 20px;
+}
+
+.titulo-tipos-calculadora {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.grafico-tipos-calculadora {
+    border: 1px solid var(--cor-texto-principal);
+    border-radius: 10px;
+    width: 100%;
+    height: 13px;
+}
+
+.preenchimento-grafico {
+    background-color: var(--cor-destaque-secundario);
+    border-radius: 10px;
+    height: 100%;
+    width: 0%;
+}
+
+/* Histórico de Cálculos */
+
+#historico-calculos {
+    margin-top: 75px;
+}
+
+#titulo-historico-calculos {
+    display: flex;
+    align-items: center;
+
+    svg {
+        width: 35px;
+        height: 35px;
+        margin-right: 10px;
+    }
+}
+
+#quantidade-calculos-guardados {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+
+    strong {
+        color: var(--cor-texto-principal);
+    }
+}
+
+
+

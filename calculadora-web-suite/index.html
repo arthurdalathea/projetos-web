@@ -42,28 +42,28 @@
         <div id="opcoes-menu-lateral">
             <nav id="opcoes-menu-lateral-calculadoras">
                 <h2>CALCULADORAS</h2>
-                <a href="#">
+                <a href="#calculadora-aritmetica">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg> <p>Aritmética</p>
                 </a>
-                <a href="#">
+                <a href="#calculadora-imc">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg> <p>IMC</p>
                 </a>
-                <a href="#">
+                <a href="#calculadora-juros">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column preview-icon"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg> <p>Juros</p>
                 </a>
-                <a href="#">
+                <a href="#calculadora-bases">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> <p>Bases</p>
                 </a>
-                <a href="#">
+                <a href="#calculadora-geometrica">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9333EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" x2="12" y1="22.08" y2="12"/></svg> <p>Geométrica</p>
                 </a>
             </nav>
             <nav id="opcoes-menu-lateral-outros">
                 <h2>OUTROS</h2>
-                <a href="#">
+                <a href="#painel-atividades">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> <p>Painel de Atividades</p>
                 </a>
-                <a href="#">
+                <a href="#historico-calculos">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-clock preview-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg> <p>Histórico de Cálculos</p>
                 </a>
             </nav>
@@ -71,7 +71,8 @@
     </aside>
 
     <main>
-        <section id="tela-inicial">
+        <!-- Tela Principal -->
+        <section id="tela-principal">
             <section id="introducao">
                 <h1 class="titulo">Calculadora Web Suite</h1>
                 <p>Uma plataforma que reúne diferentes ferramentas de cálculo em um só lugar, oferecendo praticidade e facilidade para resolver operações matemáticas, realizar conversões e obter resultados de forma rápida e simples.</p>
@@ -79,51 +80,51 @@
             <section id="escolha-calculadora">
                 <h2 class="subtitulo">Explore as Calculadoras</h2>
                 <div id="container-calculadoras">
-                    <a href="#" class="opcoes-calculadora">
+                    <a href="#calculadora-aritmetica" class="opcoes-calculadora">
                         <div class="titulos-opcao-calculadora"><span class="icone-calculadora icone-aritmetica"><img src="assets/icons/calculators-icons/calc_aritmetica.svg" alt="Imagem calculadora aritmética"></span><h3>Aritmética</h3></div>
                         <p>Realize operações matemáticas básicas, como adição, subtração, multiplicação, divisão e porcentagem.</p>
                     </a>
-                    <a href="#" class="opcoes-calculadora">
+                    <a href="#calculadora-imc" class="opcoes-calculadora">
                         <div class="titulos-opcao-calculadora"><span class="icone-calculadora icone-imc"><img src="assets/icons/calculators-icons/calc_imc.svg" alt="Imagem calculadora de IMC"></span><h3>IMC</h3></div>
                         <p>Calcule o Índice de Massa Corporal (IMC) a partir do peso e da altura informados.</p>
                     </a>
-                    <a href="#" class="opcoes-calculadora">
+                    <a href="#calculadora-juros" class="opcoes-calculadora">
                         <div class="titulos-opcao-calculadora"><span class="icone-calculadora icone-juros"><img src="assets/icons/calculators-icons/calc_juros.svg" alt="Imagem calculadora de juros"></span><h3>Juros</h3></div>
                         <p>Calcule juros simples e compostos, simulando o crescimento de valores ao longo do tempo.</p>
                     </a>
-                    <a href="#" class="opcoes-calculadora">
+                    <a href="#calculadora-bases" class="opcoes-calculadora">
                         <div class="titulos-opcao-calculadora"><span class="icone-calculadora icone-bases"><img src="assets/icons/calculators-icons/conversor_bases.svg" alt="Imagem conversor de bases"></span><h3>Bases Numéricas</h3></div>
                         <p>Converta números entre os sistemas decimal, binário, octal e hexadecimal de forma rápida e prática.
                         </p>
                     </a>
-                    <a href="#" class="opcoes-calculadora">
+                    <a href="#calculadora-geometrica" class="opcoes-calculadora">
                         <div class="titulos-opcao-calculadora"><span class="icone-calculadora icone-geometrica"><img src="assets/icons/calculators-icons/calc_geometrica.svg" alt=""></span><h3>Geométrica</h3></div>
                         <p>Calcule áreas, perímetros e volumes de diferentes figuras planas e sólidos geométricos.</p>
                     </a>
                 </div>
             </section>
-            <section id="painel-atividades">
+            <section id="painel-atividades" class="container-grande">
                 <h2 class="subtitulo">Painel de Atividades</h2>
                 <article id="atividades">
                     <div id="calculos-realizados">
-                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                       <p><strong>X</strong></p>
+                       <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                       <p class="informacao-painel-atividades">0</p>
                        <p class="descricoes-atividades">Cálculos Realizados</p>
                     </div>
                     <div id="calculos-realizados-semana">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
-                        <p><strong>X</strong></p>
+                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                        <p class="informacao-painel-atividades">0</p>
                         <p class="descricoes-atividades">Cálculos nesta semana</p>
                     </div>
                     <div id="mais-utilizada">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                        <p><strong>X</strong></p>
+                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <p class="informacao-painel-atividades">—</p>
                         <p class="descricoes-atividades">Mais utilizada</p>
                     </div>
-                    <div id="ultima-atividade">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
-                        <p><strong>X</strong></p>
-                        <p class="descricoes-atividades">Última atividade</p>
+                    <div id="ultimo-acesso">
+                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+                        <p class="informacao-painel-atividades">N/A</p>
+                        <p class="descricoes-atividades">Último Acesso</p>
                     </div>
                 </article>
                 <article id="grafico-uso-calculadoras">
@@ -131,63 +132,100 @@
                     <div class="tipos-calculadora">
                         <div class="titulo-tipos-calculadora">
                             <p>Aritmética</p>
-                            <p>X%</p>
+                            <p>0%</p>
                         </div>
-                        <div>
-                            <!-- Preenchimento do gráfico -->
+                        <div class="grafico-tipos-calculadora">
+                            <div class="preenchimento-grafico">
+                                <!-- Preenchimento do gráfico -->
+                            </div>
                         </div>
                     </div>
                     <div class="tipos-calculadora">
                         <div class="titulo-tipos-calculadora">
                             <p>IMC</p>
-                            <p>X%</p>
+                            <p>0%</p>
                         </div>
-                        <div>
-                            <!-- Preenchimento do gráfico -->
+                        <div class="grafico-tipos-calculadora">
+                            <div class="preenchimento-grafico">
+                                <!-- Preenchimento do gráfico -->
+                            </div>
                         </div>
                     </div>
                     <div class="tipos-calculadora">
                         <div class="titulo-tipos-calculadora">
                             <p>Juros</p>
-                            <p>X%</p>
+                            <p>0%</p>
                         </div>
-                        <div>
-                            <!-- Preenchimento do gráfico -->
+                        <div class="grafico-tipos-calculadora">
+                            <div class="preenchimento-grafico">
+                                <!-- Preenchimento do gráfico -->
+                            </div>
                         </div>
                     </div>
                     <div class="tipos-calculadora">
                         <div class="titulo-tipos-calculadora">
                             <p>Bases Numéricas</p>
-                            <p>X%</p>
+                            <p>0%</p>
                         </div>
-                        <div>
-                            <!-- Preenchimento do gráfico -->
+                        <div class="grafico-tipos-calculadora">
+                            <div class="preenchimento-grafico">
+                                <!-- Preenchimento do gráfico -->
+                            </div>
                         </div>
                     </div>
                     <div class="tipos-calculadora">
                         <div class="titulo-tipos-calculadora">
                             <p>Geométrica</p>
-                            <p>X%</p>
+                            <p>0%</p>
                         </div>
-                        <div>
-                            <!-- Preenchimento do gráfico -->
+                        <div class="grafico-tipos-calculadora">
+                            <div class="preenchimento-grafico">
+                                <!-- Preenchimento do gráfico -->
+                            </div>
                         </div>
                     </div>
                 </article>
-                <article id="historico-calculos">
-                    <div id="titulo-historico-calculos">
-                        <h3>Histórico de Cálculos</h3>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-clock preview-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
-                    </div>
-                    <div id="quantidade-calculos-guardados">
-                        <p><strong>X</strong></p>
-                        <p>Cálculos guardados</p>
-                    </div>
-                    <p>O histórico armazena apenas os cálculos realizados nos <strong>últimos 14 dias.</strong></p>
                 </article>
             </section>
+            <section id="historico-calculos" class="container-grande">
+                <div id="titulo-historico-calculos">
+                    <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-clock preview-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                    <h2 class="subtitulo">Histórico de Cálculos</h2>
+                </div>
+                <div id="quantidade-calculos-guardados">
+                    <p><strong>X</strong> Cálculos armazenados</p>
+                </div>
+                <p>O histórico armazena apenas os cálculos realizados nos <strong>últimos 14 dias.</strong></p>
+            </section>
+        </section>
+
+        <!-- Calculadora Aritmética -->
+        <section id="calculadora-aritmetica" class="secao-principal desaparecer">
+            <h2 class="titulo">Calculadora Aritmética</h2>
+        </section>
+
+        <!-- Calculadora IMC -->
+        <section id="calculadora-imc" class="secao-principal desaparecer">
+            <h2 class="titulo">Calculadora de IMC</h2>
+        </section>
+
+        <!-- Calculadora Juros -->
+        <section id="calculadora-juros" class="secao-principal desaparecer">
+            <h2 class="titulo">Calculadora de Juros</h2>
+        </section>
+
+        <!-- Calculadora Bases -->
+        <section id="calculadora-bases" class="secao-principal desaparecer">
+            <h2 class="titulo">Conversor de Bases Numéricas</h2>
+        </section>
+
+        <!-- Calculadora Geométrica -->
+        <section id="calculadora-geometrica" class="secao-principal desaparecer">
+            <h2 class="titulo">Calculadora Geométrica</h2>
         </section>
     </main>
+
+    
 
     <script src="js/index.js"></script>
 </body>

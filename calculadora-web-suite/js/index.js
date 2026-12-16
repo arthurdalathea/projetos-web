@@ -1,3 +1,13 @@
+const TELAS = {
+    "aritmetica": 0,
+    "imc": 1,
+    "juros": 2,
+    "bases": 3,
+    "geometrica": 4,
+    "principal": 5
+}
+console.log(history);
+
 const menu = document.querySelector("#menu-lateral");
 const overlay = document.querySelector("#overlay");
 
@@ -25,10 +35,12 @@ const containerCalculadoras = document.querySelector("#container-calculadoras");
 const opcoesCalculadoras = containerCalculadoras.querySelectorAll("a");
 
 const telaPrincipal = document.querySelector("#tela-principal");
+const painelAtividades = document.querySelector("#painel-atividades");
+const historicoCalculos = document.querySelector("#historico-calculos");
 const calculadoraAritmetica = document.querySelector("#calculadora-aritmetica");
 const calculadoraIMC = document.querySelector("#calculadora-imc");
 const calculadoraJuros = document.querySelector("#calculadora-juros");
-const calculadoraBases = document.querySelector("#calculadora-bases");
+const conversorBases = document.querySelector("#conversor-bases");
 const calculadoraGeometrica = document.querySelector("#calculadora-geometrica");
 
 
@@ -74,12 +86,14 @@ function qualTelaIsAtivada() {
 
     if (!calculadoraJuros.classList.contains("desaparecer")) return calculadoraJuros;
 
-    if (!calculadoraBases.classList.contains("desaparecer")) return calculadoraBases;
+    if (!conversorBases.classList.contains("desaparecer")) return conversorBases;
 
     if (!calculadoraGeometrica.classList.contains("desaparecer")) return calculadoraGeometrica;
 }
 
-function escolherCalculadora(e) {
+function exibirCalculadora(e) {
+    e.preventDefault();
+
     const ancora = e.target.closest("a");
 
     if (!ancora) return;
@@ -93,22 +107,34 @@ function escolherCalculadora(e) {
             const telaAtivada = qualTelaIsAtivada();
             telaAtivada.classList.add("desaparecer");
 
-            if (i === 0) {
+            if (i === TELAS.aritmetica) {
                 calculadoraAritmetica.classList.remove("desaparecer");
-            } else if (i === 1) {
+                history.pushState({tela: TELAS.aritmetica}, null, null);
+                console.log(history);
+            } else if (i === TELAS.imc) {
                 calculadoraIMC.classList.remove("desaparecer");
-            } else if (i === 2) {
+                history.pushState({tela: TELAS.imc}, null, null);
+                console.log(history);
+            } else if (i === TELAS.juros) {
                 calculadoraJuros.classList.remove("desaparecer");
-            } else if (i === 3) {
-                calculadoraBases.classList.remove("desaparecer");
+                history.pushState({tela: TELAS.juros}, null, null);
+                console.log(history);
+            } else if (i === TELAS.bases) {
+                conversorBases.classList.remove("desaparecer");
+                history.pushState({tela: TELAS.bases}, null, null);
+                console.log(history);
             } else {
                 calculadoraGeometrica.classList.remove("desaparecer");
+                history.pushState({tela: TELAS.geometrica}, null, null);
+                console.log(history);
             }
         }   
     }
 }
 
-function escolherOutros(e) {
+function exibirOutros(e) {
+    e.preventDefault();
+
     const alvo = e.target.closest("a");
 
     if (!alvo) return;
@@ -116,20 +142,55 @@ function escolherOutros(e) {
     fecharMenu();
 
     for (let i = 0; i < opcoesMenuLateralOutros.length; i++) {
-        if (alvo === opcoesMenuLateralCalculadoras[i]) {
+
+        if (alvo === opcoesMenuLateralOutros[i]) {
             const telaAtivada = qualTelaIsAtivada();
             
             if (telaAtivada !== telaPrincipal) {
                 telaAtivada.classList.add("desaparecer");
                 telaPrincipal.classList.remove("desaparecer");
             }
+            
+            if (i === 0) {
+                painelAtividades.scrollIntoView();
+            } else {
+                historicoCalculos.scrollIntoView();
+            }
+            
+            history.pushState({tela: TELAS.principal}, null, null);
+            console.log(history);
         }
     }
 }
 
-function voltarParaTelaPrincipal() {
+function voltarParaTelaPrincipal(e) {
+    e.preventDefault();
+
     qualTelaIsAtivada().classList.add("desaparecer");
     telaPrincipal.classList.remove("desaparecer");
+    history.pushState({tela: TELAS.principal}, null, null);
+    console.log(history);
+}
+
+function mostrarTela(tela) {
+    if (tela === null) return;
+
+    const TelaAtual = qualTelaIsAtivada();
+    TelaAtual.classList.add("desaparecer");
+
+    if (tela === TELAS.aritmetica) {
+        calculadoraAritmetica.classList.remove("desaparecer");
+    } else if (tela === TELAS.imc) {
+        calculadoraIMC.classList.remove("desaparecer");
+    } else if (tela === TELAS.juros) {
+        calculadoraJuros.classList.remove("desaparecer");
+    } else if (tela === TELAS.bases) {
+        conversorBases.classList.remove("desaparecer");
+    } else if (tela === TELAS.geometrica) {
+        calculadoraGeometrica.classList.remove("desaparecer");
+    } else {
+        telaPrincipal.classList.remove("desaparecer");
+    }
 }
 
 
@@ -141,10 +202,18 @@ overlay.addEventListener("click", fecharMenu);
 
 botaoTema.addEventListener("click", alterarTema);
 
-divMenuLateralCalculadoras.addEventListener("click", escolherCalculadora);
+divMenuLateralCalculadoras.addEventListener("click", exibirCalculadora);
 
-containerCalculadoras.addEventListener("click", escolherCalculadora);
+containerCalculadoras.addEventListener("click", exibirCalculadora);
 
 logoHeader.addEventListener("click", voltarParaTelaPrincipal);
 
-divMenuLateralOutros.addEventListener("click", escolherOutros);
+divMenuLateralOutros.addEventListener("click", exibirOutros);
+
+window.addEventListener("popstate", (e) => {
+    console.log(history.state);
+
+
+    mostrarTela(e.state?.tela);
+});
+

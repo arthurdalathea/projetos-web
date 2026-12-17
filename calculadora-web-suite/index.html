@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora Web Suite</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/calculadoras/aritmetica.css">
 </head>
 <body>
     <div id="overlay"></div>
@@ -201,33 +203,64 @@
         </section>
 
         <!-- Calculadora Aritmética -->
-        <section id="calculadora-aritmetica" class="secao-principal desaparecer">
+        <section id="calculadora-aritmetica" class="desaparecer">
             <h2 class="titulo">Calculadora Aritmética</h2>
+            <section id="container-calculadora">
+                <div id="painel-resultado">
+                    <p id="painel-resultado-resposta">0</p>
+                    <p id="painel-resultado-valor">0000 + 1111</p>
+                </div>
+                <article id="botoes-calculadora">
+                    <button type="button" id="botao-calculadora-parenteses-1" class="botoes-calculadora-normal">(</button>
+                    <button type="button" id="botao-calculadora-parenteses-2" class="botoes-calculadora-normal">)</button>
+                    <button type="button" id="botao-calculadora-porcentagem" class="botoes-calculadora-operacao">%</button>
+                    <button type="button" id="botao-calculadora-limpar" class="botoes-calculadora-normal">CE</button>
+
+                    <button type="button" id="botao-calculadora-7" class="botoes-calculadora-normal">7</button>
+                    <button type="button" id="botao-calculadora-8" class="botoes-calculadora-normal">8</button>
+                    <button type="button" id="botao-calculadora-9" class="botoes-calculadora-normal">9</button>
+                    <button type="button" id="botao-calculadora-divisao" class="botoes-calculadora-operacao">&divide;</button>
+
+                    <button type="button" id="botao-calculadora-4" class="botoes-calculadora-normal">4</button>
+                    <button type="button" id="botao-calculadora-5" class="botoes-calculadora-normal">5</button>
+                    <button type="button" id="botao-calculadora-6" class="botoes-calculadora-normal">6</button>
+                    <button type="button" id="botao-calculadora-multiplicacao" class="botoes-calculadora-operacao">&times;</button>
+
+                    <button type="button" id="botao-calculadora-1" class="botoes-calculadora-normal">1</button>
+                    <button type="button" id="botao-calculadora-2" class="botoes-calculadora-normal">2</button>
+                    <button type="button" id="botao-calculadora-3" class="botoes-calculadora-normal">3</button>
+                    <button type="button" id="botao-calculadora-subtracao" class="botoes-calculadora-operacao">&minus;</button>
+
+                    <button type="button" id="botao-calculadora-0" class="botoes-calculadora-normal">0</button>
+                    <button type="button" id="botao-calculadora-ponto" class="botoes-calculadora-normal">.</button>
+                    <button type="button" id="botao-calculadora-igual">&equals;</button>
+                    <button type="button" id="botao-calculadora-adicao" class="botoes-calculadora-operacao">&plus;</button>
+                </article>
+            </section>
         </section>
 
         <!-- Calculadora IMC -->
-        <section id="calculadora-imc" class="secao-principal desaparecer">
+        <section id="calculadora-imc" class="desaparecer">
             <h2 class="titulo">Calculadora de IMC</h2>
         </section>
 
         <!-- Calculadora Juros -->
-        <section id="calculadora-juros" class="secao-principal desaparecer">
+        <section id="calculadora-juros" class="desaparecer">
             <h2 class="titulo">Calculadora de Juros</h2>
         </section>
 
         <!-- Calculadora Bases -->
-        <section id="conversor-bases" class="secao-principal desaparecer">
+        <section id="conversor-bases" class="desaparecer">
             <h2 class="titulo">Conversor de Bases Numéricas</h2>
         </section>
 
         <!-- Calculadora Geométrica -->
-        <section id="calculadora-geometrica" class="secao-principal desaparecer">
+        <section id="calculadora-geometrica" class="desaparecer">
             <h2 class="titulo">Calculadora Geométrica</h2>
         </section>
     </main>
 
-    
-
-    <script src="js/index.js"></script>
+   <script src="js/global.js"></script>
+   <script src="js/calculadoras/aritmetica.js"></script>
 </body>
 </html>

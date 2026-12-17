@@ -1,0 +1,92 @@
+@charset "UTF-8";
+
+/*==========================
+    CALC. ARITMÉTICA
+
+--cor-destaque-aritmetica: #60A5FA;
+--cor-destaque-hover-aritmetica: #93C5FD;
+--cor-fundo-destaque-aritmetica: #172554;
+===========================*/
+
+#calculadora-aritmetica {
+    text-align: center;
+    margin: auto;
+}
+
+#container-calculadora {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--cor-cards);
+    border: 1px  solid var(--cor-bordas);
+    padding: 15px;
+    margin-top: 60px;
+    margin-inline: auto;
+}
+
+/* Painel dos Resultados */
+
+#painel-resultado {
+    width: 100%;
+    height: 100px;
+    background-color: var(--fundo-icone-aritmetica);
+    border-radius: 10px;
+    border: 1px solid var(--cor-bordas);
+    padding: 0 10px 15px 10px;
+    margin-inline: auto;
+    margin-top: 30px;   
+    display: flex;
+
+    flex-flow: column;
+    align-items: flex-end;
+    justify-content: space-around;
+}
+
+#painel-resultado p#painel-resultado-valor{
+    color: var(--cor-texto-principal);
+    font-size: 2.2rem;
+}
+
+#painel-resultado p#painel-resultado-resposta {
+    color: var(--cor-texto-secundario);
+}
+
+/* Botões da calculadora */
+
+#botoes-calculadora {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+}
+
+#botoes-calculadora button {
+    height: 75px;
+    border: 1px solid var(--cor-bordas);
+    border-radius: 15px;
+    color: var(--cor-texto-principal);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.botoes-calculadora-normal {
+    background-color: var(--cor-fundo);
+}
+
+.botoes-calculadora-operacao {
+    background-color: var(--fundo-icone-aritmetica);
+}
+
+#botao-calculadora-igual {
+    background-color: var(--cor-destaque-aritmetica);
+    color: var(--cor-cards);
+}
+
+/* Media Queries */
+
+@media (min-width: 450px) {
+    #container-calculadora {
+        border-radius: 20px;
+    }
+}
+
+

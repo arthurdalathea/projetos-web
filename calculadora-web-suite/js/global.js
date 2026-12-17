@@ -1,3 +1,5 @@
+/* OBS: A CADA VEZ QUE O SITE REDIRECIONA O USUÁRIO PARA UMA NOVA ABA, REGISTRAR ISSO NO HISTÓRICO DE NAVEGAÇÕES */
+
 const TELAS = {
     "aritmetica": 0,
     "imc": 1,
@@ -42,6 +44,15 @@ const calculadoraIMC = document.querySelector("#calculadora-imc");
 const calculadoraJuros = document.querySelector("#calculadora-juros");
 const conversorBases = document.querySelector("#conversor-bases");
 const calculadoraGeometrica = document.querySelector("#calculadora-geometrica");
+
+/* CÓDIGO PARA CONTROLAR O RELOAD DA PÁGINA */
+const navegacao = performance.getEntriesByType("navigation")[0];
+
+if (navegacao.type === "reload") {
+    const estadoAtual = history.state;
+    
+    if (estadoAtual) mostrarTela(estadoAtual?.tela);
+}
 
 
 function abrirMenu() {
@@ -91,6 +102,7 @@ function qualTelaIsAtivada() {
     if (!calculadoraGeometrica.classList.contains("desaparecer")) return calculadoraGeometrica;
 }
 
+/* FUNÇÕES QUE CONTROLAM AS ÂNCORAS DO SITE */
 function exibirCalculadora(e) {
     e.preventDefault();
 

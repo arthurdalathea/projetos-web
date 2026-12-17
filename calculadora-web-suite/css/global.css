@@ -7,7 +7,7 @@
 ==================================== */
 
 :root {
-    --cor-fundo: #fbfcfd;
+    --cor-fundo: #f6f6f7;
     --cor-cards: #ffffff;
     --cor-bordas: #dce1e9;
     --cor-texto-principal: #0f172a;
@@ -22,7 +22,7 @@
     --fundo-icone-geometrica: #f4ecfc;
 
     --fonte-principal: 'Inter', sans-serif;
-    --fonte-secundaria: 'Roboto Condensed', sans-serif
+    --fonte-secundaria: 'Roboto Condensed', sans-serif;
 
     /* Calculadora Aritmética */
     --cor-destaque-aritmetica: #2563EB;
@@ -150,16 +150,10 @@ p {
 }
 
 .container-grande {
-    border: 1px solid var(--cor-bordas);
-    border-radius: 25px;
-    margin: 16px;
+    border: 1px solid var(--cor-bordas);   
     margin-top: 60px;
     padding: 15px;
     background-color: var(--cor-cards);
-}
-
-.secao-principal {
-    padding: 15px;
 }
 
 /* HEADER */
@@ -308,193 +302,3 @@ section[id] {
     padding: 3px;
     stroke: var(--cor-texto-secundario);
 }
-
-/* ==========================
-    SEÇÃO PRINCIPAL
-===========================*/
-
-/* SEÇÃO DE INTRODUÇÃO */
-
-#introducao {
-    padding: 16px;
-    border-bottom: 1px solid var(--cor-bordas);
-}
-
-/* SEÇÃO DE ESCOLHA DA CALCULADORA */
-
-#escolha-calculadora {
-    padding: 16px;
-}
-
-#container-calculadoras {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
-    gap: 16px;
-}
-
-.opcoes-calculadora {
-    width: 100%;
-    max-width: 400px;
-    height: 100%;
-    border: 1px solid var(--cor-bordas);
-    border-radius: 15px;
-    padding: 10px 20px 0 20px;
-    margin: auto;
-    margin-bottom: 30px;
-    background-color: var(--cor-cards);
-    text-decoration: none;
-    color: inherit;
-
-    transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease,
-        border-color 0.2s ease;
-}
-
-.opcoes-calculadora:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px var(--cor-bordas);
-
-    .icone-calculadora {
-        transform: scale(1.1);
-    }
-}
-
-.opcoes-calculadora h3 {
-    color: var(--cor-texto-principal);
-}
-
-.titulos-opcao-calculadora {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 10px;
-   
-}
-
-.icone-calculadora {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    transition: transform 0.2s ease;
-}
-
-.icone-calculadora img {
-    width: 20px;
-}
-
-.icone-aritmetica {
-    background-color: var(--fundo-icone-aritmetica);
-}
-
-.icone-imc {
-    background-color: var(--fundo-icone-imc);
-}
-
-.icone-juros {
-    background-color: var(--fundo-icone-juros);
-}
-
-.icone-bases {
-    background-color: var(--fundo-icone-bases);
-}
-
-.icone-geometrica {
-    background-color: var(--fundo-icone-geometrica);
-}
-
-/* PAINEL DE ATIVIDADES */
-
-#painel-atividades article {
-    margin-bottom: 50px
-}
-
-#painel-atividades h3 {
-    font-size: 1.4rem;
-}
-
-#atividades {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px 24px;
-}
-
-#atividades div {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-#atividades div svg {
-    width: 40px;
-    height: 40px;
-}
-
-#atividades div p {
-    margin-left: 5px;
-}
-
-.informacao-painel-atividades {
-    font-size: 22px;
-    color: var(--cor-texto-principal);
-}
-
-/* CALCULADORAS MAIS UTILIZADAS */
-
-.tipos-calculadora {
-    margin-top: 20px;
-}
-
-.titulo-tipos-calculadora {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 5px;
-}
-
-.grafico-tipos-calculadora {
-    border: 1px solid var(--cor-texto-principal);
-    border-radius: 10px;
-    width: 100%;
-    height: 13px;
-}
-
-.preenchimento-grafico {
-    background-color: var(--cor-destaque-secundario);
-    border-radius: 10px;
-    height: 100%;
-    width: 0%;
-}
-
-/* Histórico de Cálculos */
-
-#historico-calculos {
-    margin-top: 75px;
-}
-
-#titulo-historico-calculos {
-    display: flex;
-    align-items: center;
-
-    svg {
-        width: 35px;
-        height: 35px;
-        margin-right: 10px;
-    }
-}
-
-#quantidade-calculos-guardados {
-    font-size: 1.3rem;
-    margin-bottom: 25px;
-
-    strong {
-        color: var(--cor-texto-principal);
-    }
-}
-
-
-

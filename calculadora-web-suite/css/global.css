@@ -26,8 +26,7 @@
 
     /* Calculadora Aritmética */
     --cor-destaque-aritmetica: #2563EB;
-    --cor-destaque-hover-aritmetica: #1D4ED8;
-    --cor-fundo-destaque-aritmetica: #EFF6FF;
+    --cor-destaque-secundaria-aritmetica: #d8e8ff;
 
     /* Calculadora IMC */
     --cor-destaque-imc: #0D9488;
@@ -66,9 +65,8 @@ body.dark {
     --fundo-icone-geometrica: #3B0764;
 
     /* Calculadora Aritmética */
-    --cor-destaque-aritmetica: #60A5FA;
-    --cor-destaque-hover-aritmetica: #93C5FD;
-    --cor-fundo-destaque-aritmetica: #172554;
+    --cor-destaque-aritmetica: #4506da;
+    --cor-destaque-secundaria-aritmetica: #2b3658;
 
     /* Calculadora IMC */
     --cor-destaque-imc: #2DD4BF;
@@ -136,7 +134,7 @@ p {
 .subtitulo {
     font-family: var(--fonte-secundaria);
     font-weight: 400;
-    font-size: clamp(1.5rem, 2.5vw + 0.8rem, 2rem);
+    font-size: clamp(1.7rem, 2.5vw + 0.8rem, 2rem);
     margin: 30px 0px;
     color: var(--cor-texto-principal);
 }

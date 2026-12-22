@@ -8,10 +8,6 @@
 --cor-fundo-destaque-aritmetica: #172554;
 ===========================*/
 
-#calculadora-aritmetica {
-    text-align: center;
-    margin: auto;
-}
 
 #container-calculadora {
     width: 100%;
@@ -28,7 +24,7 @@
 #painel-resultado {
     width: 100%;
     height: 100px;
-    background-color: var(--fundo-icone-aritmetica);
+    background-color: var(--fundo-icone-cards);
     border-radius: 10px;
     box-shadow: 0 1px 1px var(--cor-bordas);
     padding: 0 10px 30px 10px;
@@ -82,17 +78,17 @@
 }
 
 .botoes-calculadora-operacao {
-    background-color: var(--cor-destaque-secundaria-aritmetica);
+    background-color: var(--cor-destaque-terciaria);
     color: var(--cor-texto-principal);
 }
 
 #botao-calculadora-igual {
-    background-color: var(--cor-destaque-aritmetica);
+    background-color: var(--cor-destaque);
     color: var(--cor-cards);
 }
 
 #botao-calculadora-limpar {
-    color: var(--cor-destaque-aritmetica);
+    color: var(--cor-destaque);
 }
 
 /* Media Queries */

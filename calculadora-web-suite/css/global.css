@@ -12,81 +12,28 @@
     --cor-bordas: #dce1e9;
     --cor-texto-principal: #0f172a;
     --cor-texto-secundario: #536072;
-    --cor-destaque: #2563eb;
-    --cor-destaque-secundario: #06b6d4;
 
-    --fundo-icone-aritmetica: #e9f0fa;
-    --fundo-icone-imc: #d3f5ed;
-    --fundo-icone-juros: #e4fceb;
-    --fundo-icone-bases: #faf5e0;
-    --fundo-icone-geometrica: #f4ecfc;
+    --cor-destaque: #2563eb;
+    --cor-destaque-secundaria: #06b6d4;
+    --cor-destaque-terciaria: #d8e8ff;
+
+    --fundo-icone-cards: #e9f0fa;
 
     --fonte-principal: 'Inter', sans-serif;
     --fonte-secundaria: 'Roboto Condensed', sans-serif;
-
-    /* Calculadora Aritmética */
-    --cor-destaque-aritmetica: #2563EB;
-    --cor-destaque-secundaria-aritmetica: #d8e8ff;
-
-    /* Calculadora IMC */
-    --cor-destaque-imc: #0D9488;
-    --cor-destaque-hover-imc: #0F766E;
-    --cor-fundo-destaque-imc: #F0FDFA;
-
-    /* Calculadora de Juros */
-    --cor-destaque-juros: #16A34A;
-    --cor-destaque-hover-juros: #15803D;
-    --cor-fundo-destaque-juros: #F0FDF4;
-
-    /* Calculadora de Bases Numéricas */
-    --cor-destaque-bases: #D97706;
-    --cor-destaque-hover-bases: #B45309;
-    --cor-fundo-destaque-bases: #FFFBEB;
-
-    /* Calculadora Geométrica */
-    --cor-destaque-geometrica: #9333EA;
-    --cor-destaque-hover-geometrica: #7E22CE;
-    --cor-fundo-destaque-geometrica: #FAF5FF;
 }
 
 body.dark {
     --cor-fundo: #080d20;
-    --cor-cards: #111a30;
+    --cor-cards: #181f31;
     --cor-bordas: #26334d;
     --cor-texto-principal: #f8fafc;
     --cor-texto-secundario: #b2c0d6;
-    --cor-destaque: #8B5CF6;
-    --cor-destaque-secundario: #3B82F6;
+    
+    --cor-destaque-secundaria: #3B82F6;
+    --cor-destaque-terciaria: #2b3658;
 
-    --fundo-icone-aritmetica: #172554;
-    --fundo-icone-imc: #042F2E;
-    --fundo-icone-juros: #052E16;
-    --fundo-icone-bases: #451A03;
-    --fundo-icone-geometrica: #3B0764;
-
-    /* Calculadora Aritmética */
-    --cor-destaque-aritmetica: #4506da;
-    --cor-destaque-secundaria-aritmetica: #2b3658;
-
-    /* Calculadora IMC */
-    --cor-destaque-imc: #2DD4BF;
-    --cor-destaque-hover-imc: #5EEAD4;
-    --cor-fundo-destaque-imc: #042F2E;
-
-    /* Calculadora de Juros */
-    --cor-destaque-juros: #4ADE80;
-    --cor-destaque-hover-juros: #86EFAC;
-    --cor-fundo-destaque-juros: #052E16;
-
-    /* Calculadora de Bases Numéricas */
-    --cor-destaque-bases: #FBBF24;
-    --cor-destaque-hover-bases: #FCD34D;
-    --cor-fundo-destaque-bases: #451A03;
-
-    /* Calculadora Geométrica */
-    --cor-destaque-geometrica: #C084FC;
-    --cor-destaque-hover-geometrica: #D8B4FE;
-    --cor-fundo-destaque-geometrica: #3B0764;
+    --fundo-icone-cards: #172554;
 }
 
 /* ==============================
@@ -148,10 +95,17 @@ p {
 }
 
 .container-grande {
-    border: 1px solid var(--cor-bordas);   
+    border: 1px solid var(--cor-bordas); 
+    max-width: 950px;  
     margin-top: 60px;
     padding: 15px;
     background-color: var(--cor-cards);
+}
+
+/* SEÇÃO DE INTRODUÇÃO */
+.introducao {
+    padding: 16px;
+    border-bottom: 1px solid var(--cor-bordas);
 }
 
 /* HEADER */

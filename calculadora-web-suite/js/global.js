@@ -182,9 +182,13 @@ function exibirOutros(e) {
 function voltarParaTelaPrincipal(e) {
     e.preventDefault();
 
-    qualTelaIsAtivada().classList.add("desaparecer");
+    const telaAtivada =  qualTelaIsAtivada();
+    telaAtivada.classList.add("desaparecer");
     telaPrincipal.classList.remove("desaparecer");
-    history.pushState({tela: TELAS.principal}, null, null);
+
+    if (telaAtivada !== telaPrincipal) {
+        history.pushState({tela: TELAS.principal}, null, null);
+    }
     console.log(history);
 }
 

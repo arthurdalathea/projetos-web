@@ -39,6 +39,8 @@
     flex-flow: column;
     align-items: flex-end;
     justify-content: flex-end;
+
+    overflow-x: auto;
 }
 
 #painel-resultado p#painel-resultado-valor{

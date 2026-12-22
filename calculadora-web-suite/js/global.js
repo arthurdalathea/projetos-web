@@ -45,6 +45,7 @@ const calculadoraJuros = document.querySelector("#calculadora-juros");
 const conversorBases = document.querySelector("#conversor-bases");
 const calculadoraGeometrica = document.querySelector("#calculadora-geometrica");
 
+
 /* CÓDIGO PARA CONTROLAR O RELOAD DA PÁGINA */
 const navegacao = performance.getEntriesByType("navigation")[0];
 
@@ -54,7 +55,7 @@ if (navegacao.type === "reload") {
     if (estadoAtual) mostrarTela(estadoAtual?.tela);
 }
 
-
+/* FUNÇÕES PARA ABRIR E FECHAR MENU */
 function abrirMenu() {
     menu.classList.add("aberto");
     overlay.classList.add("ativo");
@@ -65,6 +66,7 @@ function fecharMenu() {
     overlay.classList.remove("ativo");
 }
 
+/* FUNÇÃO PARA ALTERAR O TEMA DO SITE */
 function alterarTema() {
     const éTemaEscuro = document.body.classList.toggle("dark");
 
@@ -88,6 +90,7 @@ function alterarTema() {
 
 }
 
+/* FUNÇÃO PARA VERIFICAR QUAL PÁGINA ESTÁ ATIVADA */
 function qualTelaIsAtivada() {
     if (!telaPrincipal.classList.contains("desaparecer")) return telaPrincipal;
 
@@ -175,6 +178,7 @@ function exibirOutros(e) {
     }
 }
 
+/* FUNÇÃO PARA O BOTAO/IMAGEM DE VOLTAR PARA O MENU */
 function voltarParaTelaPrincipal(e) {
     e.preventDefault();
 
@@ -184,11 +188,12 @@ function voltarParaTelaPrincipal(e) {
     console.log(history);
 }
 
+/* FUNÇÃO PARA MOSTRAR A TELA DESEJADA */
 function mostrarTela(tela) {
     if (tela === null) return;
 
-    const TelaAtual = qualTelaIsAtivada();
-    TelaAtual.classList.add("desaparecer");
+    const telaAtual = qualTelaIsAtivada();
+    telaAtual.classList.add("desaparecer");
 
     if (tela === TELAS.aritmetica) {
         calculadoraAritmetica.classList.remove("desaparecer");

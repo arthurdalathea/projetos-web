@@ -14,13 +14,40 @@
     --cor-texto-secundario: #536072;
 
     --cor-destaque: #2563eb;
-    --cor-destaque-secundaria: #06b6d4;
+    --cor-destaque-secundaria: #06a4d4;
     --cor-destaque-terciaria: #d8e8ff;
 
     --fundo-icone-cards: #e9f0fa;
 
     --fonte-principal: 'Inter', sans-serif;
     --fonte-secundaria: 'Roboto Condensed', sans-serif;
+
+    /* CORES DO IMC */
+    --imc-gradiente-circulo-bom: conic-gradient(
+    from 220deg,
+    #16A34A,
+    #A3E635,
+    #16A34A
+    );
+    --imc-gradiente-circulo-alerta: conic-gradient(
+    from 220deg,
+    #FACC15,
+    #F97316,
+    #FACC15
+    );
+    --imc-gradiente-circulo-cuidado: conic-gradient(
+    from 220deg,
+    #F97316,
+    #DC2626,
+    #F97316
+    );
+    --imc-cor-bom-1: #147a39;
+    --imc-cor-bom-2: #4acc7a;
+    --imc-cor-alerta-1: #D97706;
+    --imc-cor-alerta-2: #FBBF24;
+    --imc-cor-cuidado-1: #DC2626;
+    --imc-cor-cuidado-2: #FB7185;
+
 }
 
 body.dark {
@@ -29,11 +56,37 @@ body.dark {
     --cor-bordas: #26334d;
     --cor-texto-principal: #f8fafc;
     --cor-texto-secundario: #b2c0d6;
-    
-    --cor-destaque-secundaria: #3B82F6;
+
+    --cor-destaque-secundaria: #833bf6;
     --cor-destaque-terciaria: #2b3658;
 
     --fundo-icone-cards: #172554;
+
+    /* CORES DO IMC */
+    --imc-gradiente-circulo-bom: conic-gradient(
+        from 220deg,
+        #4ADE80,
+        #BEF264,
+        #4ADE80
+    );
+    --imc-gradiente-circulo-alerta: conic-gradient(
+        from 220deg,
+        #fab115,
+        #ff821c,
+        #fab115
+    );
+    --imc-gradiente-circulo-cuidado: conic-gradient(
+        from 220deg,
+        #fb593c,
+        #ff4b4b,
+        #fb593c
+    );
+    --imc-cor-bom-1: #4acc7a;
+    --imc-cor-bom-2: #147a39;
+    --imc-cor-alerta-1: #FBBF24;
+    --imc-cor-alerta-2: #D97706;
+    --imc-cor-cuidado-1: #FB7185;
+    --imc-cor-cuidado-2: #DC2626;
 }
 
 /* ==============================
@@ -76,6 +129,11 @@ p {
     margin-bottom: 15px;
     font-weight: 500;
     color: var(--cor-texto-principal);
+    text-wrap: balance;
+
+    span {
+        color: var(--cor-destaque);
+    }
 }
 
 .subtitulo {
@@ -84,6 +142,7 @@ p {
     font-size: clamp(1.7rem, 2.5vw + 0.8rem, 2rem);
     margin: 30px 0px;
     color: var(--cor-texto-principal);
+    text-wrap: balance;
 }
 
 .icone {
@@ -91,15 +150,17 @@ p {
 }
 
 .desaparecer {
-    display: none;
+    display: none !important;
 }
 
 .container-grande {
     border: 1px solid var(--cor-bordas); 
     max-width: 950px;  
     margin-top: 60px;
+    margin-bottom: 10px;
     padding: 15px;
     background-color: var(--cor-cards);
+    margin-inline: auto;
 }
 
 /* SEÇÃO DE INTRODUÇÃO */

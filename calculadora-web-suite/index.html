@@ -13,29 +13,6 @@
 <body>
     <div id="overlay"></div>
 
-    <header>
-        <ul>
-            <li id="botao-abrir-menu">
-                <button>
-                    <svg id="icone-menu" class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h18"/></svg>
-                </button>
-            </li>
-            <li id="logo">
-                <a href="index.html">
-                    <img id="logo-pequena-tema-claro" src="assets/img/logo-tema-claro-pequena.png" alt="Logo Site">
-                    <img id="logo-pequena-tema-escuro" class="desaparecer" src="assets/img/logo-tema-escuro-pequena.png" alt="Logo Site">
-                </a>
-            </li>
-            <li id="botao-tema">
-                <button>
-                    <svg id="icone-sol" class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-
-                    <svg id="icone-lua" class="icone desaparecer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-                </button>
-            </li>
-        </ul>
-    </header>
-
     <aside id="menu-lateral">
         <div id="inicio-menu-lateral">
             <img id="logo-tema-claro" src="assets/img/logo-tema-claro.png" alt="Logo Site">
@@ -75,308 +52,340 @@
         </div>
     </aside>
 
+    <header>
+        <ul>
+            <li id="botao-abrir-menu">
+                <button>
+                    <svg id="icone-menu" class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h18"/></svg>
+                </button>
+            </li>
+            <li id="logo">
+                <a href="index.html">
+                    <img id="logo-pequena-tema-claro" src="assets/img/logo-tema-claro-pequena.png" alt="Logo Site">
+                    <img id="logo-pequena-tema-escuro" class="desaparecer" src="assets/img/logo-tema-escuro-pequena.png" alt="Logo Site">
+                </a>
+            </li>
+            <li id="botao-tema">
+                <button>
+                    <svg id="icone-sol" class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    <svg id="icone-lua" class="icone desaparecer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+            </li>
+        </ul>
+    </header>
+    
     <main>
         <!-- Tela Principal -->
         <section id="tela-principal">
             <section class="introducao">
-                <h1 class="titulo">Calculadora <span>Web Suite</span></h1>
-                <p>Uma plataforma que reúne diferentes ferramentas de cálculo em um só lugar, oferecendo praticidade e facilidade para resolver operações matemáticas, realizar conversões e obter resultados de forma rápida e simples.</p>
-            </section>
-            <section id="escolha-calculadora">
-                <h2 class="subtitulo">Explore as Calculadoras</h2>
-                <div id="container-calculadoras">
-                    <a href="#calculadora-aritmetica" class="opcoes-calculadora">
-                        <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_aritmetica.svg" alt="Imagem calculadora aritmética"></span><h3>Aritmética</h3></div>
-                        <p>Realize operações matemáticas básicas, como adição, subtração, multiplicação, divisão e porcentagem.</p>
-                    </a>
-                    <a href="#calculadora-imc" class="opcoes-calculadora">
-                        <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_imc.svg" alt="Imagem calculadora de IMC"></span><h3>IMC</h3></div>
-                        <p>Calcule o Índice de Massa Corporal (IMC) a partir do peso e da altura informados.</p>
-                    </a>
-                    <a href="#calculadora-juros" class="opcoes-calculadora">
-                        <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_juros.svg" alt="Imagem calculadora de juros"></span><h3>Juros</h3></div>
-                        <p>Calcule juros simples e compostos, simulando o crescimento de valores ao longo do tempo.</p>
-                    </a>
-                    <a href="#conversor-bases" class="opcoes-calculadora">
-                        <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/conversor_bases.svg" alt="Imagem conversor de bases"></span><h3>Bases Numéricas</h3></div>
-                        <p>Converta números entre os sistemas decimal, binário, octal e hexadecimal de forma rápida e prática.
-                        </p>
-                    </a>
-                    <a href="#calculadora-geometrica" class="opcoes-calculadora">
-                        <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_geometrica.svg" alt=""></span><h3>Geométrica</h3></div>
-                        <p>Calcule áreas, perímetros e volumes de diferentes figuras planas e sólidos geométricos.</p>
-                    </a>
+                <div class="conteudo-introducao">
+                    <h1 class="titulo">Calculadora <span>Web Suite</span></h1>
+                    <p>Uma plataforma que reúne diferentes ferramentas de cálculo em um só lugar, oferecendo praticidade e facilidade para resolver operações matemáticas, realizar conversões e obter resultados de forma rápida e simples.</p>
                 </div>
             </section>
-            <section id="painel-atividades" class="container-grande">
-                <h2 class="subtitulo">Painel de Atividades</h2>
-                <article id="atividades">
-                    <div id="calculos-realizados">
-                       <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                       <p class="informacao-painel-atividades">0</p>
-                       <p class="descricoes-atividades">Cálculos Realizados</p>
+            <div class="conteudo">
+                <section id="escolha-calculadora">
+                    <h2 class="subtitulo">Explore as Calculadoras</h2>
+                    <div id="container-calculadoras">
+                        <a href="#calculadora-aritmetica" class="opcoes-calculadora">
+                            <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_aritmetica.svg" alt="Imagem calculadora aritmética"></span><h3>Aritmética</h3></div>
+                            <p>Realize operações matemáticas básicas, como adição, subtração, multiplicação, divisão e porcentagem.</p>
+                        </a>
+                        <a href="#calculadora-imc" class="opcoes-calculadora">
+                            <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_imc.svg" alt="Imagem calculadora de IMC"></span><h3>IMC</h3></div>
+                            <p>Calcule o Índice de Massa Corporal (IMC) a partir do peso e da altura informados.</p>
+                        </a>
+                        <a href="#calculadora-juros" class="opcoes-calculadora">
+                            <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_juros.svg" alt="Imagem calculadora de juros"></span><h3>Juros</h3></div>
+                            <p>Calcule juros simples e compostos, simulando o crescimento de valores ao longo do tempo.</p>
+                        </a>
+                        <a href="#conversor-bases" class="opcoes-calculadora">
+                            <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/conversor_bases.svg" alt="Imagem conversor de bases"></span><h3>Bases Numéricas</h3></div>
+                            <p>Converta números entre os sistemas decimal, binário, octal e hexadecimal de forma rápida e prática.
+                            </p>
+                        </a>
+                        <a href="#calculadora-geometrica" class="opcoes-calculadora">
+                            <div class="titulos-opcao-calculadora"><span class="icone-calculadora"><img src="assets/icons/calculators-icons/calc_geometrica.svg" alt=""></span><h3>Geométrica</h3></div>
+                            <p>Calcule áreas, perímetros e volumes de diferentes figuras planas e sólidos geométricos.</p>
+                        </a>
                     </div>
-                    <div id="calculos-realizados-semana">
-                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
-                        <p class="informacao-painel-atividades">0</p>
-                        <p class="descricoes-atividades">Cálculos nesta semana</p>
-                    </div>
-                    <div id="mais-utilizada">
-                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                        <p class="informacao-painel-atividades">—</p>
-                        <p class="descricoes-atividades">Mais utilizada</p>
-                    </div>
-                    <div id="ultimo-acesso">
-                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
-                        <p class="informacao-painel-atividades">N/A</p>
-                        <p class="descricoes-atividades">Último Acesso</p>
-                    </div>
-                </article>
-                <article id="grafico-uso-calculadoras">
-                    <h3>Calculadoras mais utilizadas</h3>
-                    <div class="tipos-calculadora">
-                        <div class="titulo-tipos-calculadora">
-                            <p>Aritmética</p>
-                            <p>0%</p>
+                </section>
+                <section id="painel-atividades" class="container-grande">
+                    <h2 class="subtitulo">Painel de Atividades</h2>
+                    <article id="atividades">
+                        <div id="calculos-realizados">
+                            <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            <p class="informacao-painel-atividades">0</p>
+                            <p class="descricoes-atividades">Cálculos Realizados</p>
                         </div>
-                        <div class="grafico-tipos-calculadora">
-                            <div class="preenchimento-grafico">
-                                <!-- Preenchimento do gráfico -->
+                        <div id="calculos-realizados-semana">
+                            <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                            <p class="informacao-painel-atividades">0</p>
+                            <p class="descricoes-atividades">Cálculos nesta semana</p>
+                        </div>
+                        <div id="mais-utilizada">
+                            <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <p class="informacao-painel-atividades">—</p>
+                            <p class="descricoes-atividades">Mais utilizada</p>
+                        </div>
+                        <div id="ultimo-acesso">
+                            <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+                            <p class="informacao-painel-atividades">N/A</p>
+                            <p class="descricoes-atividades">Último Acesso</p>
+                        </div>
+                    </article>
+                    <article id="grafico-uso-calculadoras">
+                        <h3>Calculadoras mais utilizadas</h3>
+                        <div class="tipos-calculadora">
+                            <div class="titulo-tipos-calculadora">
+                                <p>Aritmética</p>
+                                <p>0%</p>
+                            </div>
+                            <div class="grafico-tipos-calculadora">
+                                <div class="preenchimento-grafico">
+                                    <!-- Preenchimento do gráfico -->
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="tipos-calculadora">
-                        <div class="titulo-tipos-calculadora">
-                            <p>IMC</p>
-                            <p>0%</p>
-                        </div>
-                        <div class="grafico-tipos-calculadora">
-                            <div class="preenchimento-grafico">
-                                <!-- Preenchimento do gráfico -->
+                        <div class="tipos-calculadora">
+                            <div class="titulo-tipos-calculadora">
+                                <p>IMC</p>
+                                <p>0%</p>
+                            </div>
+                            <div class="grafico-tipos-calculadora">
+                                <div class="preenchimento-grafico">
+                                    <!-- Preenchimento do gráfico -->
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="tipos-calculadora">
-                        <div class="titulo-tipos-calculadora">
-                            <p>Juros</p>
-                            <p>0%</p>
-                        </div>
-                        <div class="grafico-tipos-calculadora">
-                            <div class="preenchimento-grafico">
-                                <!-- Preenchimento do gráfico -->
+                        <div class="tipos-calculadora">
+                            <div class="titulo-tipos-calculadora">
+                                <p>Juros</p>
+                                <p>0%</p>
+                            </div>
+                            <div class="grafico-tipos-calculadora">
+                                <div class="preenchimento-grafico">
+                                    <!-- Preenchimento do gráfico -->
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="tipos-calculadora">
-                        <div class="titulo-tipos-calculadora">
-                            <p>Bases Numéricas</p>
-                            <p>0%</p>
-                        </div>
-                        <div class="grafico-tipos-calculadora">
-                            <div class="preenchimento-grafico">
-                                <!-- Preenchimento do gráfico -->
+                        <div class="tipos-calculadora">
+                            <div class="titulo-tipos-calculadora">
+                                <p>Bases Numéricas</p>
+                                <p>0%</p>
+                            </div>
+                            <div class="grafico-tipos-calculadora">
+                                <div class="preenchimento-grafico">
+                                    <!-- Preenchimento do gráfico -->
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="tipos-calculadora">
-                        <div class="titulo-tipos-calculadora">
-                            <p>Geométrica</p>
-                            <p>0%</p>
-                        </div>
-                        <div class="grafico-tipos-calculadora">
-                            <div class="preenchimento-grafico">
-                                <!-- Preenchimento do gráfico -->
+                        <div class="tipos-calculadora">
+                            <div class="titulo-tipos-calculadora">
+                                <p>Geométrica</p>
+                                <p>0%</p>
+                            </div>
+                            <div class="grafico-tipos-calculadora">
+                                <div class="preenchimento-grafico">
+                                    <!-- Preenchimento do gráfico -->
+                                </div>
                             </div>
                         </div>
+                    </article>
+                    </article>
+                </section>
+                <section id="historico-calculos" class="container-grande">
+                    <div id="titulo-historico-calculos">
+                        <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-clock preview-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                        <h2 class="subtitulo">Histórico de Cálculos</h2>
                     </div>
-                </article>
-                </article>
-            </section>
-            <section id="historico-calculos" class="container-grande">
-                <div id="titulo-historico-calculos">
-                    <svg class="icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-clock preview-icon"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
-                    <h2 class="subtitulo">Histórico de Cálculos</h2>
-                </div>
-                <div id="quantidade-calculos-guardados">
-                    <p><strong>X</strong> Cálculos armazenados</p>
-                </div>
-                <p>O histórico armazena apenas os cálculos realizados nos <strong>últimos 14 dias.</strong></p>
-            </section>
+                    <div id="quantidade-calculos-guardados">
+                        <p><strong>X</strong> Cálculos armazenados</p>
+                    </div>
+                    <p>O histórico armazena apenas os cálculos realizados nos <strong>últimos 14 dias.</strong></p>
+                </section>
+            </div>
         </section>
 
         <!-- Calculadora Aritmética -->
         <section id="calculadora-aritmetica" class="desaparecer">
             <div class="introducao">
-                <h2 class="titulo">Calculadora <span>Aritmética</span></h2>
-                <p>Realize operações matemáticas básicas, como adição, subtração, multiplicação, divisão e porcentagem.</p>
-            </div>
-            <section id="container-calculadora">
-                <div id="painel-resultado">
-                    <p id="painel-resultado-valor">0</p>
+                <div class="conteudo-introducao">
+                    <h2 class="titulo">Calculadora <span>Aritmética</span></h2>
+                    <p>Realize operações matemáticas básicas, como adição, subtração, multiplicação, divisão e porcentagem.</p>
                 </div>
-                <article id="botoes-calculadora">
-                    <button type="button" id="botao-calculadora-parenteses-1" class="botoes-calculadora-normal">(</button>
-                    <button type="button" id="botao-calculadora-parenteses-2" class="botoes-calculadora-normal">)</button>
-                    <button type="button" id="botao-calculadora-porcentagem" class="botoes-calculadora-operacao">%</button>
-                    <button type="button" id="botao-calculadora-limpar" class="botoes-calculadora-normal">CA</button>
-
-                    <button type="button" id="botao-calculadora-7" class="botoes-calculadora-normal">7</button>
-                    <button type="button" id="botao-calculadora-8" class="botoes-calculadora-normal">8</button>
-                    <button type="button" id="botao-calculadora-9" class="botoes-calculadora-normal">9</button>
-                    <button type="button" id="botao-calculadora-divisao" class="botoes-calculadora-operacao">&divide;</button>
-
-                    <button type="button" id="botao-calculadora-4" class="botoes-calculadora-normal">4</button>
-                    <button type="button" id="botao-calculadora-5" class="botoes-calculadora-normal">5</button>
-                    <button type="button" id="botao-calculadora-6" class="botoes-calculadora-normal">6</button>
-                    <button type="button" id="botao-calculadora-multiplicacao" class="botoes-calculadora-operacao">&times;</button>
-
-                    <button type="button" id="botao-calculadora-1" class="botoes-calculadora-normal">1</button>
-                    <button type="button" id="botao-calculadora-2" class="botoes-calculadora-normal">2</button>
-                    <button type="button" id="botao-calculadora-3" class="botoes-calculadora-normal">3</button>
-                    <button type="button" id="botao-calculadora-subtracao" class="botoes-calculadora-operacao">&minus;</button>
-
-                    <button type="button" id="botao-calculadora-0" class="botoes-calculadora-normal">0</button>
-                    <button type="button" id="botao-calculadora-ponto" class="botoes-calculadora-normal">.</button>
-                    <button type="button" id="botao-calculadora-igual">&equals;</button>
-                    <button type="button" id="botao-calculadora-adicao" class="botoes-calculadora-operacao">&plus;</button>
-                </article>
-            </section>
+            </div>
+            <div class="conteudo">
+                <section id="container-calculadora">
+                    <div id="painel-resultado">
+                        <p id="painel-resultado-valor">0</p>
+                    </div>
+                    <article id="botoes-calculadora">
+                        <button type="button" id="botao-calculadora-parenteses-1" class="botoes-calculadora-normal">(</button>
+                        <button type="button" id="botao-calculadora-parenteses-2" class="botoes-calculadora-normal">)</button>
+                        <button type="button" id="botao-calculadora-porcentagem" class="botoes-calculadora-operacao">%</button>
+                        <button type="button" id="botao-calculadora-limpar" class="botoes-calculadora-normal">CA</button>
+                        <button type="button" id="botao-calculadora-7" class="botoes-calculadora-normal">7</button>
+                        <button type="button" id="botao-calculadora-8" class="botoes-calculadora-normal">8</button>
+                        <button type="button" id="botao-calculadora-9" class="botoes-calculadora-normal">9</button>
+                        <button type="button" id="botao-calculadora-divisao" class="botoes-calculadora-operacao">&divide;</button>
+                        <button type="button" id="botao-calculadora-4" class="botoes-calculadora-normal">4</button>
+                        <button type="button" id="botao-calculadora-5" class="botoes-calculadora-normal">5</button>
+                        <button type="button" id="botao-calculadora-6" class="botoes-calculadora-normal">6</button>
+                        <button type="button" id="botao-calculadora-multiplicacao" class="botoes-calculadora-operacao">&times;</button>
+                        <button type="button" id="botao-calculadora-1" class="botoes-calculadora-normal">1</button>
+                        <button type="button" id="botao-calculadora-2" class="botoes-calculadora-normal">2</button>
+                        <button type="button" id="botao-calculadora-3" class="botoes-calculadora-normal">3</button>
+                        <button type="button" id="botao-calculadora-subtracao" class="botoes-calculadora-operacao">&minus;</button>
+                        <button type="button" id="botao-calculadora-0" class="botoes-calculadora-normal">0</button>
+                        <button type="button" id="botao-calculadora-ponto" class="botoes-calculadora-normal">.</button>
+                        <button type="button" id="botao-calculadora-igual">&equals;</button>
+                        <button type="button" id="botao-calculadora-adicao" class="botoes-calculadora-operacao">&plus;</button>
+                    </article>
+                </section>
+            </div>
         </section>
 
         <!-- Calculadora IMC -->
         <section id="calculadora-imc" class="desaparecer">
             <div class="introducao">
-                <h2 class="titulo">Calculadora de <span>IMC</span></h2>
-                <p>Calcule o Índice de Massa Corporal (IMC) a partir do peso e da altura informados.</p>
+                <div class="conteudo-introducao">
+                    <h2 class="titulo">Calculadora de <span>IMC</span></h2>
+                    <p>Calcule o Índice de Massa Corporal (IMC) a partir do peso e da altura informados.</p>
+                </div>
             </div>
-
-            <section class="container-grande" id="dados-imc">
-                <form id="formulario-imc">
-                    <section>
-                        <article>
-                            <div class="titulo-dados-imc">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                                <div>
-                                    <p class="paragrafo-grande-titulo-dados-imc">Sua Altura</p>
-                                    <p>Em metros (ex: 1.75)</p>
+            <div class="conteudo">
+                <section class="container-grande" id="dados-imc">
+                    <form id="formulario-imc">
+                        <section>
+                            <article>
+                                <div class="titulo-dados-imc">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                    <div>
+                                        <p class="paragrafo-grande-titulo-dados-imc">Sua Altura</p>
+                                        <p>Em metros (ex: 1.75)</p>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="input-container-imc">
-                                <input type="number" name="altura-imc" id="altura-imc" required>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-height preview-icon"><path d="m11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21"/><path d="M21 12h-4"/><path d="M21 16h-2"/><path d="M21 20h-4"/><path d="M21 4h-4"/><path d="M21 8h-2"/><path d="M3 13s2.415-5 5-5 5 5 5 5"/><path d="M8 8v6"/><circle cx="8" cy="4" r="1" fill="currentColor"/></svg>
-                            </div>
-                        </article>
-                        <article>
-                            <div class="titulo-dados-imc">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-weight preview-icon"><circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z"/></svg>
-                                <div>
-                                    <p class="paragrafo-grande-titulo-dados-imc">Seu Peso</p>
-                                    <p>Em quilogramas (ex: 70)</p>
+                                <div class="input-container-imc">
+                                    <input type="number" name="altura-imc" id="altura-imc" required>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person-height preview-icon"><path d="m11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21"/><path d="M21 12h-4"/><path d="M21 16h-2"/><path d="M21 20h-4"/><path d="M21 4h-4"/><path d="M21 8h-2"/><path d="M3 13s2.415-5 5-5 5 5 5 5"/><path d="M8 8v6"/><circle cx="8" cy="4" r="1" fill="currentColor"/></svg>
                                 </div>
-                            </div>
-                            <div class="input-container-imc">
-                                <input type="number" name="peso-imc" id="peso-imc" required>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-weight-tilde preview-icon"><path d="M6.5 8a2 2 0 0 0-1.906 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8z"/><path d="M7.999 15a2.5 2.5 0 0 1 4 0 2.5 2.5 0 0 0 4 0"/><circle cx="12" cy="5" r="3"/></svg>
-                            </div>
-                        </article>
+                            </article>
+                            <article>
+                                <div class="titulo-dados-imc">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-weight preview-icon"><circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z"/></svg>
+                                    <div>
+                                        <p class="paragrafo-grande-titulo-dados-imc">Seu Peso</p>
+                                        <p>Em quilogramas (ex: 70)</p>
+                                    </div>
+                                </div>
+                                <div class="input-container-imc">
+                                    <input type="number" name="peso-imc" id="peso-imc" required>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-weight-tilde preview-icon"><path d="M6.5 8a2 2 0 0 0-1.906 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8z"/><path d="M7.999 15a2.5 2.5 0 0 1 4 0 2.5 2.5 0 0 0 4 0"/><circle cx="12" cy="5" r="3"/></svg>
+                                </div>
+                            </article>
+                            <p id="erro-formulario-imc" class="desaparecer erro">ERRO! Digite todos os valores corretamente.</p>
+                        </section>
+                        <button id="botao-calcular-imc" type="submit">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+                            <p>Calcular IMC</p>
+                        </button>
+                    </form>
+                </section>
+                <section class="container-grande" id="resultado-imc">
+                    <section id="pre-resultado-imc">
+                        <h3 class="subtitulo">O resultado aparecerá aqui!</h3>
+                        <p>Informe os valores acima e pressione calcular para visualizar o resultado!</p>
                     </section>
-                    <button id="botao-calcular-imc">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
-                        <p>Calcular IMC</p>
-                    </button>
-                </form>
-            </section>
-
-            <section class="container-grande" id="resultado-imc">
-                <section id="pre-resultado-imc">
-                    <h3 class="subtitulo">O resultado aparecerá aqui!</h3>
-                    <p>Informe os valores acima e pressione calcular para visualizar o resultado!</p>
-                </section>
-
-                <section id="resultado-imc-definitivo" class="desaparecer">
-                    <article id="resultado-imc-dados">
-                        <div id="indicador-imc">
-                            <div id="indicador-imc-circulo">
-                                <span id="valor-imc">22.9</span>
-                                <p>IMC</p>
+                    <section id="resultado-imc-definitivo" class="desaparecer">
+                        <article id="resultado-imc-dados">
+                            <div id="indicador-imc">
+                                <div id="indicador-imc-circulo">
+                                    <span id="valor-imc">Num</span>
+                                    <p>IMC</p>
+                                </div>
+                            </div>
+                            <div id="resultado-imc-descricao">
+                                <div id="resultado-imc-status">
+                                    <span id="resultado-imc-icone">
+                                        <svg id="icone-imc-bom" class="desaparecer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check preview-icon"><path d="M20 6 9 17l-5-5"/></svg>
+                                        <svg id="icone-imc-alerta" class="desaparecer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-octagon-exclamation-point preview-icon"><path d="M12 16h.01"/><path d="M12 8v4"/><path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z"/></svg>
+                                        <svg id="icone-imc-cuidado" class="desaparecer"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-exclamation-point preview-icon"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                                    </span>
+                                    <span id="resultado-imc-classificacao">
+                                        Classificação
+                                    </span>
+                                </div>
+                                <p id="resultado-imc-mensagem">
+                                    Descrição do resultado.
+                                </p>
+                            </div>
+                        </article>
+                        <div id="resultado-imc-classificacoes">
+                            <div id="resultado-imc-classificacoes-titulo">
+                                <span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                                </span>
+                                <h3>Faixa de classificação</h3>
+                            </div>
+                            <div id="resultado-imc-escala-container">
+                                <svg id="indicador-imc-seta"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="32"
+                                    height="24"
+                                    viewBox="0 0 32 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    >
+                                    <path d="M 3.26 5.11 A 1.0 1.0 0 0 1 4.04 3.50 L 27.96 3.50 A 1.0 1.0 0 0 1 28.74 5.11 L 16.79 20.49 A 1.0 1.0 0 0 1 15.21 20.49 Z" />
+                                </svg>
+                                <div id="resultado-imc-escala">
+                                    <div class="resultado-imc-faixa faixa-abaixo imc-cor-cuidado-1"></div>
+                                    <div class="resultado-imc-faixa imc-cor-bom-1"></div>
+                                    <div class="resultado-imc-faixa imc-cor-alerta-1"></div>
+                                    <div class="resultado-imc-faixa faixa-obesidade imc-cor-cuidado-1"></div>
+                                </div>
+                            </div>
+                            <div id="resultado-imc-legendas">
+                                <div class="resultado-imc-legenda">
+                                    <span>Abaixo do peso</span>
+                                    <span>(&lt; 18.5)</span>
+                                </div>
+                                <div class="resultado-imc-legenda">
+                                    <span>Peso saudável</span>
+                                    <span>(18.5 &ndash; 24.9)</span>
+                                </div>
+                                <div class="resultado-imc-legenda">
+                                    <span>Sobrepeso</span>
+                                    <span>(25 &ndash; 29.9)</span>
+                                </div>
+                                <div class="resultado-imc-legenda">
+                                    <span>Obesidade</span>
+                                    <span>(&ge; 30)</span>
+                                </div>
                             </div>
                         </div>
-
-                        <div id="resultado-imc-descricao">
-                            <div id="resultado-imc-status">
-                                <span id="resultado-imc-icone">
-                                    <svg id="icone-imc-bom" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check preview-icon"><path d="M20 6 9 17l-5-5"/></svg>
-
-                                    <svg id="icone-imc-alerta"class="desaparecer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-octagon-exclamation-point preview-icon"><path d="M12 16h.01"/><path d="M12 8v4"/><path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z"/></svg>
-
-                                    <svg id="icone-imc-cuidado" class="desaparecer"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-exclamation-point preview-icon"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
-                                </span>
-                                <span id="resultado-imc-classificacao">
-                                    Peso saudável
-                                </span>
-                            </div>
-                            <p id="resultado-imc-mensagem">
-                                Seu IMC está dentro da faixa considerada
-                                saudável para sua altura.
-                            </p>
-                        </div>
-                    </article>
-
-                    <div id="resultado-imc-classificacoes">
-                        <div id="resultado-imc-classificacoes-titulo">
-                            <span>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                        <div id="resultado-imc-aviso">
+                            <span id="resultado-imc-aviso-icone">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb preview-icon"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
                             </span>
-                            <h3>Faixa de classificação</h3>
+                            <p>Lembre-se: o IMC é apenas uma referência. Consulte um profissional de saúde para uma avaliação mais completa conforme a sua idade e sexo.</p>
                         </div>
-
-                        <div id="resultado-imc-escala">
-                            <div class="resultado-imc-faixa faixa-abaixo"></div>
-                            <div class="resultado-imc-faixa faixa-saudavel"></div>
-                            <div class="resultado-imc-faixa faixa-sobrepeso"></div>
-                            <div class="resultado-imc-faixa faixa-obesidade"></div>
-                        </div>
-
-                        <div id="resultado-imc-legendas">
-                            <div class="resultado-imc-legenda">
-                                <span>Abaixo do peso</span>
-                                <span>(&lt; 18.5)</span>
-                            </div>
-                            <div class="resultado-imc-legenda">
-                                <span>Peso saudável</span>
-                                <span>(18.5 &ndash; 24.9)</span>
-                            </div>
-                            <div class="resultado-imc-legenda">
-                                <span>Sobrepeso</span>
-                                <span>(25 &ndash; 29.9)</span>
-                            </div>
-                            <div class="resultado-imc-legenda">
-                                <span>Obesidade</span>
-                                <span>(&ge; 30)</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div id="resultado-imc-aviso">
-                        <span id="resultado-imc-aviso-icone">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lightbulb preview-icon"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
-                        </span>
-                        <p>Lembre-se: o IMC é apenas uma referência. Consulte um profissional de saúde para uma avaliação mais completa.</p>
-                    </div>
+                    </section>
                 </section>
-            </section>
+            </div>
         </section>
-
         <!-- Calculadora Juros -->
         <section id="calculadora-juros" class="desaparecer">
             <h2 class="titulo">Calculadora de Juros</h2>
         </section>
-
         <!-- Calculadora Bases -->
         <section id="conversor-bases" class="desaparecer">
             <h2 class="titulo">Conversor de Bases Numéricas</h2>
         </section>
-
         <!-- Calculadora Geométrica -->
         <section id="calculadora-geometrica" class="desaparecer">
             <h2 class="titulo">Calculadora Geométrica</h2>
@@ -385,5 +394,6 @@
 
    <script src="js/global.js"></script>
    <script src="js/calculadoras/aritmetica.js"></script>
+   <script src="js/calculadoras/imc.js"></script>
 </body>
 </html>

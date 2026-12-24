@@ -15,7 +15,7 @@
 
     --cor-destaque: #2563eb;
     --cor-destaque-secundaria: #06a4d4;
-    --cor-destaque-terciaria: #d8e8ff;
+    --cor-destaque-terciaria: #cae0ff;
 
     --fundo-icone-cards: #e9f0fa;
 
@@ -77,16 +77,16 @@ body.dark {
     );
     --imc-gradiente-circulo-cuidado: conic-gradient(
         from 220deg,
-        #fb593c,
+        #fb823c,
         #ff4b4b,
-        #fb593c
+        #fb823c
     );
     --imc-cor-bom-1: #4acc7a;
     --imc-cor-bom-2: #147a39;
     --imc-cor-alerta-1: #FBBF24;
     --imc-cor-alerta-2: #D97706;
-    --imc-cor-cuidado-1: #FB7185;
-    --imc-cor-cuidado-2: #DC2626;
+    --imc-cor-cuidado-1: #ff3b4b;
+    --imc-cor-cuidado-2: #ffa3ab;
 }
 
 /* ==============================
@@ -112,6 +112,8 @@ button {
 main {
     background-color: var(--cor-fundo);
     margin-top: 100px;
+    width: 100%;
+    margin-inline: auto;
 }
 
 h3 {
@@ -153,6 +155,10 @@ p {
     display: none !important;
 }
 
+.erro {
+    color: var(--imc-cor-cuidado-1);
+}
+
 .container-grande {
     border: 1px solid var(--cor-bordas); 
     max-width: 950px;  
@@ -163,14 +169,24 @@ p {
     margin-inline: auto;
 }
 
-/* SEÇÃO DE INTRODUÇÃO */
+/* SEÇÃO DE INTRODUÇÃO E CONTEÚDO */
 .introducao {
     padding: 16px;
     border-bottom: 1px solid var(--cor-bordas);
+
+    .conteudo-introducao {
+        max-width: 700px;
+        margin-left: calc((100% - 950px) / 2);
+        margin-right: calc((100% - 950px) / 2);
+    }
+}
+
+.conteudo {
+    max-width: 1000px;
+    margin-inline: auto;
 }
 
 /* HEADER */
-
 header {
     width: 100%;
     padding: 15px;
@@ -235,7 +251,7 @@ section[id] {
 }
 
 #menu-lateral.aberto {
-    transform: translateX(0);
+    transform: translateX(0%);
 }
 
 #overlay {
@@ -314,4 +330,33 @@ section[id] {
     width: 35px;
     padding: 3px;
     stroke: var(--cor-texto-secundario);
+}
+
+
+/* MEDIA QUERIES */
+@media (min-width: 1250px) {
+    body {
+        display: grid;
+        grid-template-columns: 250px, minmax(0, 1fr);
+        min-height: 100vh;
+    }
+
+    #menu-lateral {
+        top: 0;
+        transform: translateX(0);
+
+        width: 250px;
+
+        border-right: 1px solid var(--cor-bordas);
+        background-color: var(--cor-fundo);
+    }
+
+    main {
+        position: absolute;
+    }
+
+    header, main {
+        width: calc(100% - 250px);
+        left: 250px;
+    }
 }

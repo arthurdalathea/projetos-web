@@ -161,7 +161,7 @@ p {
 
 .container-grande {
     border: 1px solid var(--cor-bordas); 
-    max-width: 950px;  
+    max-width: 970px;  
     margin-top: 60px;
     margin-bottom: 10px;
     padding: 15px;
@@ -172,12 +172,11 @@ p {
 /* SEÇÃO DE INTRODUÇÃO E CONTEÚDO */
 .introducao {
     padding: 16px;
+    padding-bottom: 40px;
     border-bottom: 1px solid var(--cor-bordas);
 
     .conteudo-introducao {
-        max-width: 700px;
-        margin-left: calc((100% - 950px) / 2);
-        margin-right: calc((100% - 950px) / 2);
+        max-width: 700px;      
     }
 }
 
@@ -198,7 +197,6 @@ header {
     z-index: 10;
     top: 0;
     left: 0;
-    width: 100%;
 }
 
 header ul {
@@ -334,7 +332,16 @@ section[id] {
 
 
 /* MEDIA QUERIES */
-@media (min-width: 1250px) {
+@media (min-width: 1000px) {
+    .conteudo-introducao {
+    margin-left: calc((100% - 966px) / 2);
+    margin-right: calc((100% - 966px) / 2);
+    }
+
+}
+
+
+@media (min-width: 1300px) {
     body {
         display: grid;
         grid-template-columns: 250px, minmax(0, 1fr);
@@ -344,11 +351,48 @@ section[id] {
     #menu-lateral {
         top: 0;
         transform: translateX(0);
-
         width: 250px;
-
         border-right: 1px solid var(--cor-bordas);
-        background-color: var(--cor-fundo);
+
+        #inicio-menu-lateral {
+            height: 77px;
+            padding: 0;
+        }
+
+        #botao-fechar-menu {
+            display: none;
+        }  
+    }
+
+    body.dark #inicio-menu-lateral {
+        height: 78px !important;
+    }
+    
+    #botao-abrir-menu {
+        display: none;
+    }
+    
+    header {
+        ul {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            width: 100%;
+        }
+
+        #logo {
+            grid-column: 2;
+            justify-self: center;
+        }
+
+        #botao-tema {
+            grid-column: 3;
+            justify-self: end;
+        }
+
+        #botao-abrir-menu {
+            display: none;
+        }
     }
 
     main {
@@ -359,4 +403,4 @@ section[id] {
         width: calc(100% - 250px);
         left: 250px;
     }
-}
+}   
